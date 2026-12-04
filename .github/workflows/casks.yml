@@ -1,0 +1,19 @@
+name: Cask checks
+
+on:
+  pull_request:
+    paths:
+      - "Casks/**"
+  push:
+    paths:
+      - "Casks/**"
+
+jobs:
+  casks:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check style
+        run: brew style Casks/*.rb
+      - name: Audit casks
+        run: brew audit --cask --online Casks/*.rb
