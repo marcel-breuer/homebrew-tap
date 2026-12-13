@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "tokenglance" do
-  version "0.1.30"
-  sha256 "10f806cf567653b877de586394680e3aeaeb917572ac49dd8f80f5e5cdc79136"
+  version "0.1.31"
+  sha256 "19480a5e7f1d2fb529bcb439806a9151c8d6a7f4de0dd8b12ccea83fefd951f7"
 
   url "https://github.com/marcel-breuer/tokenglance/releases/download/v#{version}/TokenGlance-#{version}-arm64.zip"
   name "TokenGlance"
